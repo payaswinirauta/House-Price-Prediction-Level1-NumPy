@@ -2,7 +2,7 @@
 
 Building a Machine Learning model from scratch to understand the mathematical foundations of AI.
 
-### 🎯 The "Level 1" Philosophy
+### 🎯 The "Level 1" Goal
 Most ML projects start with high-level libraries. I am building this version using **only NumPy** to master:
 - Matrix Representation of data.
 - Manual Gradient Descent & Cost Functions.
