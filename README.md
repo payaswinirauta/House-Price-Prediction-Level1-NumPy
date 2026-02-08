@@ -1,18 +1,19 @@
 # House Price Prediction (Level 1 - NumPy Only) 🏠📉
 
-This project is part of a 3-level mastery roadmap to build a deep understanding of Machine Learning from the ground up. 
+Building a Machine Learning model from scratch to understand the mathematical foundations of AI.
 
-### 🎯 Level 1 Goal
-To build a **Linear Regression model** to predict house prices using **only NumPy**. 
+### 🎯 The "Level 1" Philosophy
+Most ML projects start with high-level libraries. I am building this version using **only NumPy** to master:
+- Matrix Representation of data.
+- Manual Gradient Descent & Cost Functions.
+- Vectorized implementation of Linear Regression.
 
 ### ✅ Current Progress:
-- [x] Environment Setup (VS Code + Git CLI)
-- [x] Data Loading: Successfully loaded house data into a NumPy matrix.
-- [ ] Data Normalization (Next Step)
-- [ ] Gradient Descent Implementation
-- [ ] Model Evaluation
+- [x] Professional Environment Setup (VS Code + Git CLI).
+- [x] Data Engineering: Successfully loaded raw CSV into a NumPy Matrix.
+- [ ] Next: Feature Scaling (Min-Max Normalization).
+- [ ] Next: Gradient Descent Implementation.
 
-### 🛠️ Tech Stack
-- Python
-- NumPy (Matrix Math)
-- Git (Version Control)
+### 🚀 Technical Skills Demonstrated:
+- **Python & NumPy:** Numerical computing and matrix operations.
+- **Git/GitHub:** Version control and remote repository management via CLI.
